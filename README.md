@@ -1,6 +1,6 @@
 # portwatch-vi GitHub export
 
-Issues, pull requests and comments from `4lwayz/portwatch-vi`, exported from the GitHub REST API on 2026-12-31.
+Issues, pull requests and comments from `4lwayz/portwatch-vi`, exported from the GitHub REST API on 2027-01-01.
 
 Each file in `data/` is gzipped JSON Lines: one API object per line, unchanged.
 
